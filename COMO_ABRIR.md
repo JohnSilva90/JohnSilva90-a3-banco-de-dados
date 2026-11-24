@@ -83,6 +83,8 @@ Guia para o dia da apresentação. Siga na ordem.
 
 ## Roteiro da demonstração
 
+> Explicação de cada comando (SELECT, FROM, WHERE, ORDER BY, JOIN...) e erros comuns: [COMANDOS_SQL.md](COMANDOS_SQL.md)
+
 Depois de importar o banco, na aba **SQL** (phpMyAdmin) ou no Workbench:
 
 **1. Funcionários com cargo e departamento (JOIN)**

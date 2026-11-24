@@ -5,6 +5,23 @@ Professor: Joilson Moreira.
 
 Banco de dados relacional da **NovaTech Soluções Ltda.**, uma empresa fictícia que controlava seus funcionários em planilhas. O projeto passa por todas as etapas: levantamento de requisitos, modelo conceitual, modelo lógico, normalização (1FN, 2FN e 3FN), implementação física, manipulação dos dados e consultas SQL.
 
+## ✅ Checklist do dia da apresentação (siga na ordem)
+
+| # | O que fazer | Como |
+|---|---|---|
+| 1 | Baixar os arquivos | Botão verde **Code → Download ZIP** nesta página → **Extrair tudo** |
+| 2 | Abrir o XAMPP | Menu Iniciar → **XAMPP Control Panel** |
+| 3 | Ligar o servidor | **Start** no **Apache** e **Start** no **MySQL** (os dois ficam verdes) |
+| 4 | Abrir o phpMyAdmin | No navegador: **`localhost/phpmyadmin`** |
+| 5 | Importar o banco | **Sem clicar em nenhum banco**, aba **Importar** → **Escolher arquivo** → `sql/gestao_funcionarios_completo.sql` → **Importar** |
+| 6 | Conferir | Na esquerda aparece **`gestao_funcionarios`** com **12 tabelas** |
+| 7 | Rodar as consultas | Clique no banco → aba **SQL** → cole o comando → **Executar** |
+| 8 | Mostrar as regras | Rode os comandos que **dão erro de propósito** (RN03 e RN05) |
+| 9 | Recomeçar, se precisar | Importe o `gestao_funcionarios_completo.sql` de novo |
+
+📘 **Detalhes de cada passo e solução de problemas:** [COMO_ABRIR.md](COMO_ABRIR.md)
+🧾 **Comandos SQL explicados, prontos para copiar:** [COMANDOS_SQL.md](COMANDOS_SQL.md)
+
 ## Equipe
 
 - Adalto Alves Moreira Júnior
@@ -21,6 +38,7 @@ Banco de dados relacional da **NovaTech Soluções Ltda.**, uma empresa fictíci
 
 ```
 COMO_ABRIR.md                        -> passo a passo para abrir e apresentar
+COMANDOS_SQL.md                      -> guia de comandos SQL com exemplos e erros comuns
 sql/
   gestao_funcionarios_completo.sql   -> script único: cria o banco, insere os dados e roda as consultas
   01_ddl.sql                         -> criação das tabelas, restrições e gatilhos (DDL)
