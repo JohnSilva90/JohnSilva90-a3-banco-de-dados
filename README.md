@@ -20,6 +20,7 @@ Banco de dados relacional da **NovaTech Soluções Ltda.**, uma empresa fictíci
 ## Estrutura do repositório
 
 ```
+COMO_ABRIR.md                        -> passo a passo para abrir e apresentar
 sql/
   gestao_funcionarios_completo.sql   -> script único: cria o banco, insere os dados e roda as consultas
   01_ddl.sql                         -> criação das tabelas, restrições e gatilhos (DDL)
@@ -32,22 +33,17 @@ diagramas/
 
 ## Como executar
 
+> 📘 **Passo a passo completo, com XAMPP, MySQL Workbench, roteiro da apresentação e solução de problemas: [COMO_ABRIR.md](COMO_ABRIR.md)**
+
+Resumo rápido com o XAMPP:
+
+1. Baixe este repositório: botão verde **Code → Download ZIP** e extraia.
+2. Abra o **XAMPP Control Panel** e clique em **Start** no **Apache** e no **MySQL**.
+3. Acesse `http://localhost/phpmyadmin`.
+4. **Sem selecionar nenhum banco**, clique na aba **Importar**, escolha `sql/gestao_funcionarios_completo.sql` e clique em **Importar**.
+5. Clique no banco `gestao_funcionarios`, abra a aba **SQL**, cole uma consulta e clique em **Executar**.
+
 O script funciona no **MySQL 8** e no **MariaDB** (que vem no XAMPP).
-
-### Opção 1: XAMPP + phpMyAdmin
-
-1. Abra o **XAMPP Control Panel** e clique em **Start** no **Apache** e no **MySQL**.
-2. No navegador, acesse `http://localhost/phpmyadmin`.
-3. **Sem selecionar nenhum banco**, vá na aba **Importar**, escolha `sql/gestao_funcionarios_completo.sql` e clique em **Importar**.
-4. O banco `gestao_funcionarios` aparece na lateral. Para rodar uma consulta, clique no banco, abra a aba **SQL**, cole a consulta e clique em **Executar**.
-
-### Opção 2: MySQL Workbench
-
-1. Conecte na instância local.
-2. Menu **File → Open SQL Script** e escolha `sql/gestao_funcionarios_completo.sql`.
-3. Clique no ícone de raio (⚡) para executar o script inteiro.
-
-> O script começa com `DROP DATABASE IF EXISTS gestao_funcionarios`, então pode ser executado quantas vezes for preciso: ele sempre recria o banco do zero.
 
 ## O banco em números
 
@@ -70,19 +66,7 @@ O script funciona no **MySQL 8** e no **MariaDB** (que vem no XAMPP).
 
 ## Roteiro da demonstração
 
-1. Importar `gestao_funcionarios_completo.sql`.
-2. Mostrar algumas consultas, por exemplo a **J1** (funcionário com cargo e departamento), a **Q1** (quem ganha acima da média) e a **H1** (departamentos com mais de 3 funcionários).
-3. Mostrar uma regra de negócio funcionando. O comando abaixo deve ser **bloqueado** com a mensagem `RN03: salario fora da faixa salarial do cargo`:
-
-```sql
-UPDATE funcionario SET salario = 20000 WHERE id_funcionario = 4;
-```
-
-4. Mostrar o histórico salarial gravado automaticamente pelo gatilho:
-
-```sql
-SELECT * FROM historico_salarial;
-```
+As consultas prontas para copiar e colar estão em [COMO_ABRIR.md](COMO_ABRIR.md#roteiro-da-demonstração).
 
 ---
 
